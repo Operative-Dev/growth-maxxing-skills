@@ -1,0 +1,36 @@
+# Chapter Detection Configuration
+# Three-tier fallback strategy for segmenting long videos
+
+methods:
+  - youtube_chapters  # Extract from video metadata (preferred)
+  - audio_silence     # Detect silence gaps > min_gap_seconds
+  - fixed_time        # Fallback: segment into fixed-length chunks
+
+youtube_chapters:
+  # yt-dlp extracts chapter markers from video metadata
+  # Works for most YouTube videos with chapter timestamps
+  enabled: true
+
+audio_silence:
+  # Detect silence gaps to find natural breakpoints
+  min_gap_seconds: 2.0
+  min_chapter_duration: 60  # Minimum chapter length (seconds)
+  max_chapters: 10
+  
+  # Silence threshold in dB (lower = more sensitive)
+  silence_threshold_db: -40
+  
+  # Frame size for silence detection
+  frame_ms: 100
+
+fixed_time:
+  # Fallback: fixed-length segments
+  segment_minutes: 15
+  max_segments: 12
+  
+  # Titles for fixed segments
+  title_template: "Segment {index} ({start}-{end} min)"
+
+# Global limits
+max_chapters: 6  # Cap total chapters for cost control
+min_video_duration_for_chapters: 300  # 5 minutes - skip chaptering for short videos

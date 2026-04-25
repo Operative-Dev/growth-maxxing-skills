@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "quality": "ultra photorealistic",
+    "resolution": "8k",
+    "camera": "iPhone 15 Pro",
+    "lens": "24mm wide",
+    "aspect_ratio": "4:5",
+    "style": "natural restaurant portrait, warm ambient lighting, candid luxury lifestyle, shallow depth of field"
+  },
+  "character_lock": {
+    "age": "mid-late 20s (clearly adult)",
+    "gender_presentation": "feminine",
+    "skin_tone": "fair",
+    "hair": {
+      "color": "light blonde",
+      "style": "soft loose waves, side-parted, polished but natural volume"
+    },
+    "eyes": "light blue-gray",
+    "face": {
+      "shape": "oval",
+      "features": "soft refined features, delicate nose, subtle cheek definition",
+      "skin": "smooth natural complexion with soft glow"
+    },
+    "body": {
+      "type": "slim",
+      "framing": "upper body seated portrait"
+    }
+  },
+  "scene": {
+    "location": "upscale restaurant booth",
+    "time": "late afternoon / early evening",
+    "atmosphere": "warm, elegant, intimate, cozy"
+  },
+  "camera_perspective": {
+    "pov": "seated across the table from the subject",
+    "camera_mode": "standard iPhone photo",
+    "distance": "about 1-1.5 meters away",
+    "angle": "straight-on slightly above table level",
+    "framing": "vertical portrait, subject centered slightly right, menu visible in foreground",
+    "focus": "sharp focus on subject, softly blurred background",
+    "depth": "natural shallow depth of field"
+  },
+  "subject": {
+    "action": "sitting in a restaurant booth, lightly touching her hair near one ear, looking off to the side",
+    "pose": {
+      "position": "seated upright in a brown leather booth",
+      "posture": "elegant, relaxed, poised",
+      "left_hand": "resting on the table near the menu",
+      "right_hand": "raised near ear, adjusting hair or earpiece",
+      "head": {
+        "tilt": "slight turn to the right",
+        "gaze": "looking away from camera, thoughtful and soft"
+      },
+      "expression": "gentle closed-mouth smile, calm and confident"
+    },
+    "outfit": {
+      "dress": {
+        "type": "long-sleeve fitted V-neck dress or top",
+        "color": "ivory / cream white",
+        "fit": "sleek, tailored, elegant",
+        "fabric": "smooth satin-like or stretch silk finish"
+      },
+      "jewelry": {
+        "earrings": "long dangling rhinestone earrings",
+        "rings": "statement rings on right hand",
+        "additional": "subtle elegant accessories"
+      },
+      "other_details": [
+        "white manicure",
+        "large green statement ring"
+      ]
+    },
+    "hair_makeup": {
+      "hair": "soft blonde waves with smooth blowout finish",
+      "makeup": "natural glam, luminous skin, defined lashes, soft pink-nude lips"
+    }
+  },
+  "environment": {
+    "interior_details": [
+      "brown tufted leather booth seating",
+      "wooden table and wood paneling",
+      "large black metal-framed glass partition behind subject",
+      "high ceiling with exposed wooden beams",
+      "arched architectural details",
+      "warm recessed ceiling lights",
+      "candle on the ledge behind the subject",
+      "plants on the left side of frame",
+      "restaurant menu open in foreground"
+    ],
+    "lighting": {
+      "type": "warm natural indoor ambient light mixed with soft architectural lighting",
+      "effect": "gentle flattering glow on skin, cozy upscale dining mood",
+      "shadows": "soft natural shadows, no harsh contrast"
+    },
+    "background": {
+      "clarity": "softly blurred but still recognizable restaurant interior",
+      "elements": "glass partition, candle, arches, wood beams, plants"
+    }
+  },
+  "vibe": {
+    "mood": "elegant, feminine, refined, quietly luxurious",
+    "energy": "soft confidence, date-night chic, polished lifestyle content",
+    "content": "candid upscale restaurant portrait"
+  },
+  "photography_rules": {
+    "composition": {
+      "foreground_interest": "menu visible at bottom of frame adds realism and context",
+      "subject_priority": "subject is the clear focal point",
+      "balance": "restaurant architecture frames the subject symmetrically"
+    },
+    "camera_specs": {
+      "mode": "standard iPhone portrait-style capture",
+      "focus": "face and upper body sharp",
+      "exposure": "balanced for warm indoor restaurant lighting"
+    },
+    "authenticity": {
+      "natural_skin_texture": true,
+      "realistic_lighting": true,
+      "no_heavy_post_processing": true,
+      "candid_luxury_feel": true
+    },
+    "realism": {
+      "skin": "natural texture, soft highlights",
+      "lighting": "true warm indoor light behavior",
+      "colors": "rich wood tones, cream fabric, warm golden ambience",
+      "sharpness": "crisp subject with natural background falloff"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+# Multi-Reel Pipeline Configuration
+# Settings for processing long videos (1-3 hours)
+
+reel:
+  duration: 90  # Target reel duration in seconds
+  max_reels: 6  # Maximum reels to produce
+  
+  # Each reel should cover at least this percentage of its segment
+  min_reel_coverage_percent: 3
+  
+  # Window extraction settings
+  peak_window_before: 5.0  # Seconds before peak
+  peak_window_after: 10.0  # Seconds after peak
+  min_peak_distance: 5.0   # Minimum distance between peaks
+
+kimi_sampling:
+  # Cost control: limit which reels go to Kimi
+  default: 3      # Default: analyze 3 reels
+  thorough: 6     # --thorough mode: analyze all reels
+  
+  # Strategy for selecting reels for Kimi analysis
+  # Options: first_n, spread, energy_variance
+  strategy: "first_n"
+  
+  # Reels with higher audio energy variance are prioritized
+  energy_variance_weight: 1.0
+
+clip_selection:
+  # Global deduplication across all reels
+  global_dedupe_iou: 0.5
+  
+  # Minimum clips per reel (for fairness)
+  min_clips_per_reel: 0
+  
+  # Maximum clips per reel (prevent dominance)
+  max_clips_per_reel: 3
+  
+  # Use source timestamps for dedupe (not reel timestamps)
+  dedupe_by_source_time: true
+
+# Scoring weights (merged with select_clips.py defaults)
+weights:
+  audio_energy: 0.30
+  kimi: 0.30
+  llm: 0.40
+
+# Memory safety
+memory:
+  # Build reels sequentially (not parallel)
+  sequential_build: true
+  
+  # Clean up intermediate files between reels
+  cleanup_between_reels: true
+  
+  # Maximum memory threshold (GB) - adjust reel count if exceeded
+  max_memory_gb: 8
+
+# Auto-enable multi-reel for long videos
+auto_enable:
+  # Automatically use multi-reel for videos > this duration
+  min_duration_minutes: 60
+  
+  # Scale max_reels based on video duration
+  duration_based_scaling:
+    60min: 2 reels
+    120min: 4 reels
+    180min: 6 reels
