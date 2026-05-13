@@ -1,0 +1,27 @@
+{
+  "topic": "SunnyStik sunscreen struggle",
+  "template": "panik",
+  "client": "sunnystik",
+  "aspect_ratio": "9:16",
+  "duration_per_panel": 5,
+  "panels": [
+    {
+      "label": "Panel 1 (Panik)",
+      "overlay_text": "Sunscreen time with the kids",
+      "scene_description": "Stressed mom in her early 30s at the beach, holding a half-empty sunscreen bottle and a tube squeezing out white lotion all over her hands, sand sticking to the lotion. She has a frustrated, overwhelmed expression. Wearing a casual summer t-shirt and sunglasses pushed up on her head. Bright beach background with umbrella.",
+      "motion_description": "She looks down at her messy hands with a stressed sigh, shoulders dropping slightly"
+    },
+    {
+      "label": "Panel 2 (Kalm)",
+      "overlay_text": "Found the SunnyStik applicator",
+      "scene_description": "Same mom in her early 30s at the beach, now holding the SunnyStik applicator (a small tulip-shaped foam tip applicator). She has a relieved, happy smile. Clean hands. Wearing the same casual summer t-shirt and sunglasses pushed up on her head. Same bright beach background.",
+      "motion_description": "She looks at the SunnyStik with a warm relieved smile, gentle nod of approval"
+    },
+    {
+      "label": "Panel 3 (Panik)",
+      "overlay_text": "Wait it actually works",
+      "scene_description": "Same mom in her early 30s at the beach, now easily applying sunscreen to a young child (age 4-5) using the SunnyStik applicator. Both mom and child are smiling and happy. Clean hands. Mom wearing same casual summer t-shirt and sunglasses on head. Child in a colorful swimsuit. Bright beach background.",
+      "motion_description": "Mom gently applies sunscreen with the SunnyStik on child arm, both laughing"
+    }
+  ]
+}

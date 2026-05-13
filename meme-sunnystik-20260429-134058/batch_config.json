@@ -1,0 +1,20 @@
+[
+  {
+    "prompt": "Candid smartphone photograph of a frazzled mother in her mid-30s at the beach on a sunny day, wearing a white linen shirt over a navy swimsuit, sunglasses pushed up on her messy bun. She is frantically trying to rub thick white sunscreen onto a squirming 3-year-old toddler in a bright yellow swimsuit who is twisting away, arms flailing. Sunscreen is smeared on the mom's hands and forearms, sand stuck to the lotion making it gritty and messy. Mom has a stressed, overwhelmed facial expression — furrowed brows, tight lips, eyes wide. Bright golden-hour beach lighting, ocean waves and beach umbrella visible in the soft-focus background. Shot on iPhone 15, natural light, slight film grain, authentic candid family photo aesthetic. Two people.",
+    "output": "/root/.openclaw/workspace/meme-sunnystik-20260429-134058/panel_1.jpg",
+    "aspect_ratio": "9:16",
+    "seed": 42
+  },
+  {
+    "prompt": "Candid smartphone photograph of a relaxed mother in her mid-30s sitting on a beach towel on a sunny day, wearing the same white linen shirt over a navy swimsuit, sunglasses pushed up on her messy bun. She is holding a SunnyStik sunscreen applicator — a cute tulip-shaped foam-tipped wand — with one hand, examining it with a relieved smile and raised eyebrows of pleasant surprise. Her other hand is clean and resting on her knee. The toddler in a bright yellow swimsuit is sitting happily beside her playing with a small sand toy, calm and content. Warm golden-hour lighting, beach umbrella and ocean in the soft-focus background. Shot on iPhone 15, natural light, slight film grain, authentic candid family photo aesthetic. Two people.",
+    "output": "/root/.openclaw/workspace/meme-sunnystik-20260429-134058/panel_2.jpg",
+    "aspect_ratio": "9:16",
+    "seed": 43
+  },
+  {
+    "prompt": "Candid smartphone photograph of a happy mother in her mid-30s at the beach on a sunny day, wearing the same white linen shirt over a navy swimsuit, sunglasses pushed up on her messy bun. She is gently and effortlessly applying sunscreen to her toddler's arm using the SunnyStik tulip-shaped foam applicator — a smooth, clean motion. Both the mom and the 3-year-old toddler in a bright yellow swimsuit are laughing and smiling, the child is relaxed and cooperative. Mom's hands are completely clean. Bright golden-hour beach lighting, ocean waves and beach umbrella visible in the soft-focus background. Shot on iPhone 15, natural light, slight film grain, authentic candid family photo aesthetic. Two people.",
+    "output": "/root/.openclaw/workspace/meme-sunnystik-20260429-134058/panel_3.jpg",
+    "aspect_ratio": "9:16",
+    "seed": 44
+  }
+]

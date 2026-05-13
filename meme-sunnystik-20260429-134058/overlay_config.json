@@ -1,0 +1,44 @@
+{
+  "overlays": [
+    {
+      "text": "When it's sunscreen time with the kids...",
+      "font_size": 56,
+      "position": "center_top",
+      "start": 0,
+      "end": 5,
+      "color": "white",
+      "border_color": "black",
+      "border_width": 3
+    },
+    {
+      "text": "Until you discover SunnyStik ✨",
+      "font_size": 56,
+      "position": "center_top",
+      "start": 5,
+      "end": 10,
+      "color": "white",
+      "border_color": "black",
+      "border_width": 3
+    },
+    {
+      "text": "Squirt, swipe, apply 🎉",
+      "font_size": 56,
+      "position": "center_top",
+      "start": 10,
+      "end": 15,
+      "color": "white",
+      "border_color": "black",
+      "border_width": 3
+    },
+    {
+      "text": "@SunnyStik",
+      "font_size": 36,
+      "position": "center_bottom",
+      "start": 0,
+      "end": 15,
+      "color": "#FFD700",
+      "border_color": "black",
+      "border_width": 2
+    }
+  ]
+}
