@@ -75,6 +75,28 @@ def _ytdlp_download(url: str, output_dir: str, max_duration: int,
     if "youtube.com" in url or "youtu.be" in url:
         cmd.extend(["--remote-components", "ejs:github"])
 
+    # TikTok: use ScrapeCreators API instead of yt-dlp (bypasses IP blocking)
+    if "tiktok.com" in url.lower():
+        scrape_key = os.environ.get("SCRAPECREATORS_API_KEY", "").strip()
+        if scrape_key:
+            script_path = "/opt/video-api/scripts/download_tiktok_scrapecreators.py"
+            if os.path.exists(script_path):
+                print(f"[download_long] Downloading TikTok via ScrapeCreators API")
+                output_path = os.path.join(output_dir, "reference.mp4")
+                result = subprocess.run(
+                    [sys.executable or "python3", script_path, url, output_path],
+                    capture_output=True, text=True, timeout=300
+                )
+                if result.returncode == 0 and os.path.isfile(output_path) and os.path.getsize(output_path) > 1000:
+                    print(f"[download_long] ScrapeCreators download succeeded: {output_path}")
+                    return output_path, {}
+                else:
+                    print(f"[download_long] ScrapeCreators download failed, falling back to yt-dlp: {result.stderr[-500:]}", file=sys.stderr)
+            else:
+                print(f"[download_long] ScrapeCreators script not found, falling back to yt-dlp", file=sys.stderr)
+        else:
+            print("[download_long] SCRAPECREATORS_API_KEY not set, falling back to yt-dlp for TikTok", file=sys.stderr)
+
     if max_duration and max_duration > 0:
         cmd.extend(["--match-filter", f"duration<={max_duration}"])
 
